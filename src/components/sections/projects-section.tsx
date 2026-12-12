@@ -2,15 +2,16 @@
 
 import { useRef } from "react";
 import { motion, useMotionTemplate, useMotionValue, useSpring } from "framer-motion";
-import { PORTFOLIO_DATA } from "@/data/portfolio";
-import { ExternalLink, FolderGit2 } from "lucide-react";
+import Link from "next/link";
+import { PORTFOLIO_DATA, ProjectItem } from "@/data/portfolio";
+import { ArrowRight, ExternalLink, FolderGit2 } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 
 const ROTATION_RANGE = 12;
 const HALF_ROTATION_RANGE = 12 / 2;
 
-function TiltCard({ project, index }: { project: any, index: number }) {
+function TiltCard({ project, index }: { project: ProjectItem, index: number }) {
   const ref = useRef<HTMLDivElement>(null);
 
   const x = useMotionValue(0);
@@ -72,6 +73,7 @@ function TiltCard({ project, index }: { project: any, index: number }) {
                     href={project.github} 
                     target="_blank" 
                     rel="noopener noreferrer"
+                    aria-label={`${project.title} GitHub repository`}
                     className="p-2 rounded-full bg-white/5 hover:bg-primary/20 text-muted-foreground hover:text-primary transition-all cursor-none"
                   >
                     <FaGithub size={20} />
@@ -82,6 +84,7 @@ function TiltCard({ project, index }: { project: any, index: number }) {
                     href={project.live} 
                     target="_blank" 
                     rel="noopener noreferrer"
+                    aria-label={`${project.title} live demo`}
                     className="p-2 rounded-full bg-white/5 hover:bg-primary/20 text-muted-foreground hover:text-primary transition-all cursor-none"
                   >
                     <ExternalLink size={20} />
@@ -90,13 +93,24 @@ function TiltCard({ project, index }: { project: any, index: number }) {
               </div>
             </div>
             <CardTitle className="text-2xl font-bold font-heading group-hover:text-primary transition-colors">
-              {project.title}
+              <h3>
+                <Link href={`/projects/${project.slug}`} className="hover:underline">
+                  {project.title}
+                </Link>
+              </h3>
             </CardTitle>
           </CardHeader>
-          <CardContent className="flex-grow">
+          <CardContent className="flex-grow flex flex-col justify-between gap-4">
             <p className="text-muted-foreground text-balance">
               {project.description}
             </p>
+            <Link
+              href={`/projects/${project.slug}`}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline w-fit"
+            >
+              Project details
+              <ArrowRight size={14} />
+            </Link>
           </CardContent>
           <CardFooter>
             <ul className="flex flex-wrap gap-2 mt-auto">

@@ -9,6 +9,7 @@ import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { Mail, MapPin, Send } from "lucide-react";
 import { toast } from "sonner";
 import { ConnectEmailMenu } from "@/components/connect-email-menu";
+import { trackEvent } from "@/lib/analytics";
 
 import {
   Form,
@@ -51,6 +52,7 @@ export function ContactSection() {
       });
 
       if (response.ok) {
+        trackEvent("contact_submit", { status: "success" });
         toast.success("Message sent successfully!", {
           description: "I'll get back to you as soon as possible.",
         });

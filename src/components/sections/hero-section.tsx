@@ -235,10 +235,22 @@ export function HeroSection() {
           </div>
 
           <div ref={socialRef} className="flex items-center justify-center lg:justify-start gap-6">
-            <a href={PORTFOLIO_DATA.github} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform cursor-none">
+            <a
+              href={PORTFOLIO_DATA.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Viraj Jain on GitHub"
+              className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform cursor-none"
+            >
               <FaGithub size={24} />
             </a>
-            <a href={PORTFOLIO_DATA.linkedin} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform cursor-none">
+            <a
+              href={PORTFOLIO_DATA.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Viraj Jain on LinkedIn"
+              className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform cursor-none"
+            >
               <FaLinkedin size={24} />
             </a>
             <ConnectEmailMenu>

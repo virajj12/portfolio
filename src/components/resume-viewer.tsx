@@ -2,8 +2,10 @@
 
 import { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Download, FileText } from "lucide-react";
+import { X, Download, ExternalLink, FileText } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 interface ResumeViewerProps {
   children: React.ReactNode;
@@ -61,9 +63,18 @@ export function ResumeViewer({ children }: ResumeViewerProps) {
                     Resume
                   </div>
                   <div className="flex items-center gap-2">
+                    <Link
+                      href="/resume"
+                      onClick={() => setIsOpen(false)}
+                      className="hidden sm:flex items-center gap-1.5 px-3 py-2 bg-white/5 hover:bg-white/10 text-foreground rounded-lg transition-colors font-medium text-sm"
+                    >
+                      <ExternalLink size={15} />
+                      HTML View
+                    </Link>
                     <a
                       href="/resume.pdf"
                       download="Viraj_Jain_Resume.pdf"
+                      onClick={() => trackEvent("resume_download", { source: "modal" })}
                       className="flex items-center gap-2 px-4 py-2 bg-primary/10 hover:bg-primary/20 text-primary rounded-lg transition-colors font-medium text-sm"
                     >
                       <Download size={16} />
@@ -71,6 +82,7 @@ export function ResumeViewer({ children }: ResumeViewerProps) {
                     </a>
                     <button
                       onClick={() => setIsOpen(false)}
+                      aria-label="Close resume viewer"
                       className="p-2 hover:bg-white/10 rounded-lg transition-colors text-muted-foreground hover:text-foreground"
                     >
                       <X size={20} />

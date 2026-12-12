@@ -1,0 +1,31 @@
+# Viraj Jain — Developer Portfolio
+
+> Computer Science Engineering student at Alva's Institute of Engineering and Technology (Karnataka, India) and Full-Stack Developer building scalable, data-driven applications with Python, Java, React, Next.js, Node.js, FastAPI, and applied machine learning.
+
+## Primary Pages
+- [Home & Portfolio](https://virajjain.vercel.app/): Overview, bio, education, technical skills, featured projects, experience, FAQs, and contact form.
+- [HTML Resume](https://virajjain.vercel.app/resume): Full structured resume including education, certifications, skills, projects, and leadership experience.
+- [PDF Resume](https://virajjain.vercel.app/resume.pdf): Downloadable resume PDF.
+
+## Projects
+- [College Connect](https://virajjain.vercel.app/projects/college-connect): Centralized academic notification platform built with Node.js, Express.js, MongoDB, and React featuring JWT role-based access control and a dynamic filterable feed. Live: https://college-connect-alvas.vercel.app | GitHub: https://github.com/virajj12/College-Connect
+- [Habit Tracker Pro](https://virajjain.vercel.app/projects/habit-tracker-pro): Full-stack habit management platform with authentication, role-based database models, and custom React heatmaps built with React, Node.js, MongoDB, and Tailwind CSS. Live: https://habit-tracker-pro-azure.vercel.app/ | GitHub: https://github.com/virajj12/habit-tracker-pro
+- [SecureVault](https://virajjain.vercel.app/projects/securevault): Applied cryptography platform using AES-256 encryption, HMAC trapdoor blind indexing for encrypted search, and real-time audit trails built with Python, Streamlit, and SQLite. GitHub: https://github.com/virajj12/securevault
+- [Smart Hotel Monitoring System](https://virajjain.vercel.app/projects/smart-hotel-monitoring-system): Real-time YOLO and OpenCV computer-vision system via FastAPI for kitchen hygiene monitoring, pest/dress-code detection, and threaded SMTP snapshot alerts. GitHub: https://github.com/vinith-0430/Smart-hotel-monitoring-system
+
+## Core Skills & Certifications
+- Languages & Frontend: Java, Python, JavaScript, C, React.js, HTML5, CSS3
+- Backend & Data Engineering: Node.js, FastAPI, Streamlit, Pandas, NumPy
+- Databases & Cloud: SQL, MongoDB, SQLite, Firebase, Vercel
+- Certifications: Infosys Springboard – Associate in IT Foundation Skills (Java), DSA, DBMS, NoSQL
+
+## Education & Leadership
+- B.E. Computer Science, Alva's Institute of Engineering and Technology (Pursuing, CGPA 7.81)
+- Promotion Team Lead, Xypheria (National Level Hackathon) — drove 100,000+ dashboard views
+- Video Editor & Social Media Team, TEDx AIET
+
+## Contact & Profiles
+- Email: vjvirajjain122005@gmail.com
+- GitHub: https://github.com/virajj12
+- LinkedIn: https://linkedin.com/in/viraj-jain25
+- Location: Karnataka, India

@@ -30,6 +30,7 @@ export function Footer() {
                 href={PORTFOLIO_DATA.github}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Viraj Jain on GitHub"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-colors"
               >
                 <FaGithub size={20} />
@@ -38,6 +39,7 @@ export function Footer() {
                 href={PORTFOLIO_DATA.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Viraj Jain on LinkedIn"
                 className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-colors cursor-none"
               >
                 <FaLinkedin size={20} />
@@ -55,7 +57,7 @@ export function Footer() {
           <div>
             <h4 className="font-heading font-bold mb-4">Quick Links</h4>
             <ul className="space-y-2">
-              {["Home", "About", "Skills", "Projects", "Contact"].map((link) => (
+              {["Home", "About", "Skills", "Projects", "FAQ", "Contact"].map((link) => (
                 <li key={link}>
                   <Link
                     href={`#${link.toLowerCase()}`}
@@ -65,6 +67,14 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/resume"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Resume
+                </Link>
+              </li>
             </ul>
           </div>
 
