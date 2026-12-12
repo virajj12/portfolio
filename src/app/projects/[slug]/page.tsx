@@ -100,15 +100,17 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
         {/* Actions */}
         <div className="flex flex-wrap items-center gap-4 mb-12">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/5 border border-white/15 hover:border-primary/50 hover:bg-white/10 transition-colors font-medium"
-          >
-            <FaGithub size={18} />
-            View Source on GitHub
-          </a>
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/5 border border-white/15 hover:border-primary/50 hover:bg-white/10 transition-colors font-medium"
+            >
+              <FaGithub size={18} />
+              View Source on GitHub
+            </a>
+          )}
           {project.live && (
             <a
               href={project.live}
@@ -153,7 +155,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         {/* Internal links to other projects */}
         <section className="pt-10 border-t border-white/10">
           <h2 className="text-2xl font-heading font-bold mb-6">More Projects by {PORTFOLIO_DATA.name}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {otherProjects.map((item) => (
               <Link
                 key={item.slug}

@@ -7,7 +7,7 @@ import { ResumeStructuredData } from "@/components/structured-data";
 
 export const metadata: Metadata = {
   title: "Resume",
-  description: `Resume of ${PORTFOLIO_DATA.name} — Computer Science Engineering student and Full-Stack Developer skilled in Python, Java, React, Next.js, Node.js, and FastAPI.`,
+  description: `Resume of ${PORTFOLIO_DATA.name} — Final-year B.E. Computer Science Engineering student and Full-Stack Developer skilled in Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, and YOLOv8.`,
   alternates: {
     canonical: "/resume",
   },
@@ -55,7 +55,7 @@ export default function ResumePage() {
             {PORTFOLIO_DATA.name}
           </h1>
           <p className="text-xl text-primary font-heading font-medium mb-4">
-            Computer Science Engineering Student & Full-Stack Developer
+            Final-Year B.E. Computer Science Engineering Student & Full-Stack Developer
           </p>
           <p className="text-muted-foreground leading-relaxed mb-6">
             {PORTFOLIO_DATA.about.bio}
@@ -105,6 +105,11 @@ export default function ResumePage() {
                 <div>
                   <h3 className="font-heading font-bold text-lg">{edu.degree}</h3>
                   <p className="text-muted-foreground text-sm">{edu.institution}</p>
+                  {"coursework" in edu && edu.coursework && (
+                    <p className="text-xs text-muted-foreground mt-1.5">
+                      Relevant Coursework: {edu.coursework}
+                    </p>
+                  )}
                 </div>
                 <div className="sm:text-right">
                   <span className="text-primary font-mono text-sm block">{edu.year}</span>
@@ -117,7 +122,7 @@ export default function ResumePage() {
 
         {/* Skills */}
         <section className="mb-12">
-          <h2 className="text-2xl font-heading font-bold mb-6">Technical Skills & Certifications</h2>
+          <h2 className="text-2xl font-heading font-bold mb-6">Technical Skills</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {PORTFOLIO_DATA.skills.map((group) => (
               <div key={group.category} className="p-5 rounded-xl bg-white/5 border border-white/10">

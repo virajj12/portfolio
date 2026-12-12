@@ -31,6 +31,7 @@ export function HomeStructuredData() {
         email: `mailto:${PORTFOLIO_DATA.email}`,
         address: {
           "@type": "PostalAddress",
+          addressLocality: "Moodbidri",
           addressRegion: "Karnataka",
           addressCountry: "IN",
         },
@@ -85,7 +86,7 @@ export function HomeStructuredData() {
               "@id": `${SITE_URL}/#person`,
             },
             keywords: project.tech.join(", "),
-            codeRepository: project.github,
+            ...(project.github ? { codeRepository: project.github } : {}),
             ...(project.live ? { mainEntityOfPage: project.live } : {}),
           },
         })),
@@ -138,12 +139,12 @@ export function ProjectStructuredData({ project }: { project: ProjectItem }) {
         ],
       },
       {
-        "@type": "SoftwareSourceCode",
+        "@type": project.github ? "SoftwareSourceCode" : "WebSite",
         name: project.title,
         description: project.description,
         url: projectUrl,
-        codeRepository: project.github,
-        programmingLanguage: project.tech,
+        ...(project.github ? { codeRepository: project.github } : {}),
+        ...(project.github ? { programmingLanguage: project.tech } : { keywords: project.tech.join(", ") }),
         author: {
           "@type": "Person",
           name: PORTFOLIO_DATA.name,

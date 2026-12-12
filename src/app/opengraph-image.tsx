@@ -108,7 +108,7 @@ export default function OpenGraphImage() {
           <div style={{ display: "flex", gap: "18px" }}>
             <span>Python</span>
             <span>•</span>
-            <span>Java</span>
+            <span>TypeScript</span>
             <span>•</span>
             <span>React & Next.js</span>
             <span>•</span>

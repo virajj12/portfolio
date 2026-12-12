@@ -7,7 +7,7 @@ export type ProjectItem = {
   tech: string[];
   description: string;
   highlights: string[];
-  github: string;
+  github?: string;
   live?: string;
   featured: boolean;
 };
@@ -23,40 +23,42 @@ export const PORTFOLIO_DATA = {
   email: "vjvirajjain122005@gmail.com",
   github: "https://github.com/virajj12",
   linkedin: "https://linkedin.com/in/viraj-jain25",
-  location: "Karnataka, India",
+  location: "Moodbidri, Karnataka, India",
   hero: {
     greeting: "Hi, I'm",
     roles: [
-      "Computer Science Engineering Student",
+      "Final-Year CS Engineering Student",
       "Full-Stack Developer",
-      "ML & Data Enthusiast",
+      "Backend & Computer Vision Builder",
     ],
     valueProp:
-      "Building data-driven, real-world applications with Python, Java, and full-stack web technologies.",
+      "Building full-stack web applications, REST APIs, and applied AI systems with Python, TypeScript, Next.js, and FastAPI.",
   },
   about: {
-    bio: "I am a Computer Science Engineering student at Alva's Institute of Engineering and Technology with a strong foundation in Python, Java, and full-stack web technologies. I am passionate about turning data into real-world impact through algorithmic thinking and machine learning concepts. My goal is to build scalable, data-driven applications that solve complex problems.",
+    bio: "I am a final-year B.E. Computer Science Engineering student at Alva's Institute of Engineering and Technology (CGPA 7.81). I have built and deployed full-stack web applications and REST APIs in Python and JavaScript/TypeScript—including a live production website as sole developer and a secure, role-based MERN platform. Strong in backend development, databases, and debugging, I focus on building reliable, scalable software.",
     stats: {
       cgpa: "7.81",
-      institute: "Alva's Institute of Engineering and Technology",
-      location: "Karnataka, India",
+      institute: "Alva's Institute of Engineering and Technology (AIET)",
+      location: "Moodbidri, Karnataka, India",
     },
     education: [
       {
-        degree: "B.E. Computer Science",
-        institution: "School of Computer Engineering, Alva's Institute of Engineering and Technology",
+        degree: "B.E. Computer Science Engineering",
+        institution: "Alva's Institute of Engineering and Technology (AIET)",
         score: "CGPA 7.81",
-        year: "Pursuing",
+        year: "2027",
+        coursework:
+          "Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks, Software Engineering",
       },
       {
-        degree: "PUC",
-        institution: "Jain Junior College, Moodubidri, Karnataka",
+        degree: "PUC (Higher Secondary)",
+        institution: "Jain Junior College, Moodbidri",
         score: "89.33%",
         year: "2021–2023",
       },
       {
-        degree: "SSLC",
-        institution: "Blossom English Medium School, Belvai, Karnataka",
+        degree: "SSLC (Secondary School)",
+        institution: "Blossom English Medium School",
         score: "94.56%",
         year: "2021",
       },
@@ -64,126 +66,161 @@ export const PORTFOLIO_DATA = {
   },
   skills: [
     {
-      category: "Core Technologies",
-      items: ["Java", "React.js", "JavaScript", "Python", "C", "HTML5", "CSS3"],
+      category: "Languages",
+      items: ["Python", "JavaScript", "TypeScript", "C", "SQL", "HTML", "CSS"],
     },
     {
-      category: "Databases & Cloud",
-      items: ["SQL", "MongoDB", "SQLite", "Firebase", "Vercel"],
+      category: "Frontend",
+      items: ["React.js", "Next.js", "Tailwind CSS"],
     },
     {
-      category: "Web, Integration & Data Engineering",
-      items: ["Node.js", "FastAPI", "Streamlit", "Pandas", "NumPy"],
+      category: "Backend & APIs",
+      items: [
+        "Node.js",
+        "Express.js",
+        "FastAPI",
+        "REST APIs",
+        "Asynchronous Programming",
+        "Multithreading",
+      ],
     },
     {
-      category: "Certifications",
-      items: ["Infosys Springboard – Associate in IT Foundation Skills (Java)", "DSA", "DBMS", "NoSQL"],
+      category: "Databases & Platforms",
+      items: ["MongoDB", "SQLite", "Git", "GitHub", "Linux", "Postman", "Vercel"],
+    },
+    {
+      category: "Security",
+      items: [
+        "AES-256 Encryption",
+        "HMAC",
+        "JWT Authentication",
+        "Role-Based Access Control (RBAC)",
+      ],
+    },
+    {
+      category: "AI & Computer Vision",
+      items: ["YOLOv8", "OpenCV", "Object Detection"],
     },
   ],
   projects: [
     {
       slug: "college-connect",
       title: "College Connect",
-      category: "Full-Stack Web Application",
-      tech: ["Node.js", "Express.js", "MongoDB", "React"],
+      category: "Role-Based Collaboration Platform",
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
       description:
-        "Centralized platform for academic notifications with JWT-secured role-based access control for faculty to manage announcements, plus a dynamic filterable React feed for curriculum updates.",
+        "Full-stack MERN collaboration and academic notifications platform featuring role-based access control (RBAC), JWT authentication, and indexed MongoDB queries for responsive REST API calls.",
       highlights: [
-        "JWT-authenticated role-based access control separating faculty publishing permissions from student views.",
-        "Dynamic filterable React feed for real-time academic and curriculum announcements.",
-        "RESTful Node.js and Express.js backend backed by MongoDB.",
+        "Developed a full-stack MERN application with role-based access control (RBAC) and JWT authentication.",
+        "Designed MongoDB schemas and indexed queries for reliable data persistence and responsive REST API calls.",
+        "Built a filterable React.js interface for students and faculty announcements.",
       ],
       github: "https://github.com/virajj12/College-Connect",
       live: "https://college-connect-alvas.vercel.app",
       featured: true,
     },
     {
-      slug: "habit-tracker-pro",
-      title: "Habit Tracker Pro",
-      category: "Full-Stack Productivity Platform",
-      tech: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+      slug: "verspektive",
+      title: "VerspeKtive",
+      category: "Multi-Brand Media Company Website",
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "GSAP", "Vercel"],
       description:
-        "Full-stack habit management platform with secure authentication, role-based database models, and custom React heatmap components for visualizing daily logs.",
+        "Production website designed and built as sole developer for a media and production company covering video production, studio rentals, and sub-brands, featuring Framer Motion and GSAP scroll animations.",
       highlights: [
-        "Secure user authentication paired with role-based MongoDB data models.",
-        "Custom React heatmap visualization components to track daily habit consistency.",
-        "Responsive Tailwind CSS interface deployed on Vercel/Azure cloud hosting.",
+        "Designed and built, as sole developer, a responsive website for a media and production company covering video production, studio rentals, and several sub-brands.",
+        "Built animated, component-based pages in Next.js and TypeScript, with Tailwind CSS styling and Framer Motion and GSAP scroll animations.",
+        "Deployed the site to production on Vercel at theverspektive.com (verspektive.in).",
       ],
-      github: "https://github.com/virajj12/habit-tracker-pro",
-      live: "https://habit-tracker-pro-azure.vercel.app/",
-      featured: false,
-    },
-    {
-      slug: "securevault",
-      title: "SecureVault",
-      category: "Applied Cryptography & Security",
-      tech: ["Python", "Streamlit", "SQLite", "Cryptography"],
-      description:
-        "Security platform using AES-256 encryption and a real-time audit trail, with blind indexing via HMAC trapdoors enabling searchable encrypted data without ever exposing plaintext.",
-      highlights: [
-        "AES-256 symmetric encryption for stored sensitive records in SQLite.",
-        "Blind indexing with HMAC trapdoors allowing search queries over encrypted fields without exposing plaintext.",
-        "Real-time audit trail logging access and cryptographic operations in Streamlit.",
-      ],
-      github: "https://github.com/virajj12/securevault",
+      live: "https://theverspektive.com",
       featured: true,
     },
     {
       slug: "smart-hotel-monitoring-system",
       title: "Smart Hotel Monitoring System",
-      category: "Computer Vision & FastAPI",
-      tech: ["Python", "FastAPI", "YOLO", "OpenCV"],
+      category: "Real-Time PPE & Hygiene Violation Detection",
+      tech: ["Python", "FastAPI", "YOLOv8", "OpenCV", "MongoDB", "React.js"],
       description:
-        "Computer-vision system (YOLO) for real-time kitchen hygiene monitoring — detects pests and dress-code violations and triggers threaded SMTP email alerts with snapshot evidence.",
+        "FastAPI backend and React dashboard detecting PPE and hygiene violations in hotel kitchens using YOLOv8 and OpenCV at ~18 FPS with ~1.8s end-to-end alert latency and multithreaded notifications; co-authored an IEEE-format paper.",
       highlights: [
-        "Real-time YOLO and OpenCV inference pipeline for kitchen hygiene compliance.",
-        "Automated detection of pests and staff dress-code violations.",
-        "Threaded SMTP email alert dispatch attaching captured snapshot evidence via FastAPI.",
+        "Built a FastAPI backend and React dashboard that detects PPE and hygiene violations in hotel kitchens using YOLOv8 and OpenCV, running at about 18 FPS with about 1.8 s end-to-end alert latency on a GTX 1650.",
+        "Implemented asynchronous multithreaded notification delivery so alerts never block the main processing thread.",
+        "Co-authored an IEEE-format research paper documenting the system architecture and detection pipeline.",
       ],
       github: "https://github.com/vinith-0430/Smart-hotel-monitoring-system",
+      featured: true,
+    },
+    {
+      slug: "securevault",
+      title: "SecureVault",
+      category: "Encrypted Credential Manager",
+      tech: ["Python", "Streamlit", "SQLite", "AES-256"],
+      description:
+        "Encrypted credential manager using AES-256 encryption and HMAC-based blind indexing so credentials never appear in plaintext in the database or logs, backed by audit logging and secure SDLC practices.",
+      highlights: [
+        "Built a credential manager using AES-256 encryption and HMAC-based blind indexing so credentials never appear in plaintext in the database or logs.",
+        "Added audit logging, input validation, and modular error handling following secure SDLC practices.",
+        "Backed encrypted record persistence with SQLite and an interactive Streamlit interface.",
+      ],
+      github: "https://github.com/virajj12/securevault",
+      featured: true,
+    },
+    {
+      slug: "habit-tracker-pro",
+      title: "Habit Tracker Pro",
+      category: "Analytics Dashboard",
+      tech: ["React.js", "Node.js", "MongoDB", "Tailwind CSS"],
+      description:
+        "Full-stack analytics dashboard with a custom React heatmap and REST APIs that aggregate and visualize user habit trends.",
+      highlights: [
+        "Built a full-stack dashboard with a custom React heatmap and REST APIs that aggregate and visualize user habit trends.",
+        "Backed user habit logs and analytics with Node.js and MongoDB.",
+        "Styled a responsive interface with Tailwind CSS deployed to cloud hosting.",
+      ],
+      github: "https://github.com/virajj12/habit-tracker-pro",
+      live: "https://habit-tracker-pro-azure.vercel.app/",
       featured: false,
     },
   ] satisfies ProjectItem[],
   experience: [
     {
       title: "Promotion Team Lead",
-      organization: "Xypheria (National Level Hackathon)",
+      organization: "Xypheria National Hackathon",
       description:
-        "Spearheaded digital promotion, driving 100,000+ dashboard views and maximizing participation through data-driven strategy.",
+        "Led outreach that drove 150,000+ platform views; managed task distribution and deadlines across the team.",
     },
     {
-      title: "Video Editor & Social Media Team",
+      title: "Media & Production Team",
       organization: "TEDx AIET",
       description:
-        "Produced engaging promotional content with a multidisciplinary team, amplifying the event's digital footprint.",
+        "Scripted and edited video content to event quality standards.",
     },
     {
-      title: "Event Branding & Digital Promotion",
-      organization: "Various College Events",
+      title: "Technical Event Operations",
+      organization: "Alva's Institute of Engineering and Technology",
       description:
-        "Directed social media strategy and designed visual assets for major college events.",
+        "Coordinated workshop scheduling, logistics, and setup.",
     },
   ],
   faqs: [
     {
       question: "Who is Viraj Jain?",
       answer:
-        "Viraj Jain is a Computer Science Engineering student at Alva's Institute of Engineering and Technology in Karnataka, India, and a Full-Stack Developer focused on Python, Java, React, Next.js, Node.js, and applied machine learning.",
+        "Viraj Jain is a final-year B.E. Computer Science Engineering student (CGPA 7.81) at Alva's Institute of Engineering and Technology in Moodbidri, Karnataka, India, and a Full-Stack Developer focused on Python, JavaScript/TypeScript, React, Next.js, Node.js, and FastAPI.",
     },
     {
       question: "What technologies and stacks does Viraj Jain specialize in?",
       answer:
-        "Viraj works with Java, Python, JavaScript, C, React.js, Node.js, FastAPI, Streamlit, Pandas, NumPy, SQL, MongoDB, SQLite, Firebase, and Vercel, alongside foundational certifications in Java, DSA, DBMS, and NoSQL.",
+        "Viraj works with Python, JavaScript, TypeScript, C, SQL, HTML, CSS, React.js, Next.js, Tailwind CSS, Node.js, Express.js, FastAPI, MongoDB, SQLite, YOLOv8, OpenCV, and security tooling including AES-256 encryption, HMAC, JWT authentication, and RBAC.",
     },
     {
       question: "What are Viraj Jain's notable software engineering projects?",
       answer:
-        "Notable projects include College Connect (a JWT-secured academic notification platform using React, Node.js, and MongoDB), SecureVault (AES-256 encrypted storage with HMAC blind indexing), Habit Tracker Pro, and a YOLO/FastAPI Smart Hotel Monitoring System.",
+        "Notable projects include VerspeKtive (a live Next.js/TypeScript production website built as sole developer), College Connect (a role-based MERN platform with JWT), Smart Hotel Monitoring System (FastAPI, YOLOv8, and OpenCV at ~18 FPS), SecureVault (AES-256 and HMAC blind-indexed credential manager), and Habit Tracker Pro.",
     },
     {
       question: "How can I view Viraj Jain's resume or get in touch?",
       answer:
-        "You can view the interactive resume page or download the PDF directly on the site, reach out via the contact form, or connect on GitHub (virajj12) and LinkedIn (viraj-jain25).",
+        "You can view the HTML resume page at /resume, download the PDF directly from the site, send a message through the contact form, or connect on GitHub (virajj12) and LinkedIn (viraj-jain25).",
     },
   ] satisfies FaqItem[],
 };

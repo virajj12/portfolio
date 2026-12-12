@@ -65,6 +65,12 @@ export function AboutSection() {
                       <div className="inline-block px-3 py-1 bg-white/10 rounded-full text-sm font-medium">
                         {edu.score}
                       </div>
+                      {"coursework" in edu && edu.coursework && (
+                        <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
+                          <span className="text-foreground/90 font-medium">Coursework:</span>{" "}
+                          {edu.coursework}
+                        </p>
+                      )}
                     </CardContent>
                   </Card>
                 </motion.div>

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: `%s | ${PORTFOLIO_DATA.name}`,
   },
   description:
-    "Portfolio of Viraj Jain, a Computer Science Engineering student and Full-Stack Developer in Karnataka, India building scalable web and ML apps with Python, Java, React, Next.js, and FastAPI.",
+    "Portfolio of Viraj Jain, a final-year B.E. Computer Science Engineering student and Full-Stack Developer in Moodbidri, Karnataka, India building scalable web apps, REST APIs, and applied AI systems with Python, TypeScript, React, Next.js, and FastAPI.",
   applicationName: `${PORTFOLIO_DATA.name} Portfolio`,
   keywords: [
     "Viraj Jain",
@@ -47,9 +47,10 @@ export const metadata: Metadata = {
     "Full-Stack Developer Karnataka",
     "Computer Science Engineering Student India",
     "Python Developer",
-    "Java Developer",
+    "TypeScript Developer",
     "React Next.js Developer",
     "FastAPI Developer",
+    "YOLOv8 OpenCV",
     "Alva's Institute of Engineering and Technology",
   ],
   authors: [{ name: PORTFOLIO_DATA.name, url: SITE_URL }],
@@ -73,7 +74,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${PORTFOLIO_DATA.name} | Full-Stack Developer & Computer Science Student`,
     description:
-      "Building data-driven, scalable applications with Python, Java, React, Next.js, FastAPI, and applied machine learning.",
+      "Building full-stack web applications, REST APIs, and applied AI systems with Python, TypeScript, React, Next.js, FastAPI, and YOLOv8.",
     url: SITE_URL,
     siteName: `${PORTFOLIO_DATA.name} Portfolio`,
     locale: "en_US",
@@ -83,7 +84,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${PORTFOLIO_DATA.name} | Full-Stack Developer & Computer Science Student`,
     description:
-      "Computer Science Engineering student & Full-Stack Developer building scalable applications with Python, Java, React, Next.js, and FastAPI.",
+      "Final-year Computer Science Engineering student & Full-Stack Developer building scalable apps with Python, TypeScript, React, Next.js, and FastAPI.",
   },
   verification: {
     google: "WsyCp8HLphRFGiA_jc0j-Ofki8B3t1srYfa1eneVM70",

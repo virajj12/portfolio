@@ -1,31 +1,38 @@
 # Viraj Jain — Developer Portfolio
 
-> Computer Science Engineering student at Alva's Institute of Engineering and Technology (Karnataka, India) and Full-Stack Developer building scalable, data-driven applications with Python, Java, React, Next.js, Node.js, FastAPI, and applied machine learning.
+> Final-year B.E. Computer Science Engineering student at Alva's Institute of Engineering and Technology (CGPA 7.81) in Moodbidri, Karnataka, India. Full-Stack Developer building web applications, REST APIs, and applied AI/computer vision systems with Python, JavaScript, TypeScript, React.js, Next.js, Node.js, and FastAPI.
 
 ## Primary Pages
-- [Home & Portfolio](https://virajjain.vercel.app/): Overview, bio, education, technical skills, featured projects, experience, FAQs, and contact form.
-- [HTML Resume](https://virajjain.vercel.app/resume): Full structured resume including education, certifications, skills, projects, and leadership experience.
+- [Home & Portfolio](https://virajjain.vercel.app/): Overview, summary, education, technical skills, projects, leadership, FAQs, and contact form.
+- [HTML Resume](https://virajjain.vercel.app/resume): Full structured resume including education, coursework, technical skills, projects, and leadership activities.
 - [PDF Resume](https://virajjain.vercel.app/resume.pdf): Downloadable resume PDF.
 
 ## Projects
-- [College Connect](https://virajjain.vercel.app/projects/college-connect): Centralized academic notification platform built with Node.js, Express.js, MongoDB, and React featuring JWT role-based access control and a dynamic filterable feed. Live: https://college-connect-alvas.vercel.app | GitHub: https://github.com/virajj12/College-Connect
-- [Habit Tracker Pro](https://virajjain.vercel.app/projects/habit-tracker-pro): Full-stack habit management platform with authentication, role-based database models, and custom React heatmaps built with React, Node.js, MongoDB, and Tailwind CSS. Live: https://habit-tracker-pro-azure.vercel.app/ | GitHub: https://github.com/virajj12/habit-tracker-pro
-- [SecureVault](https://virajjain.vercel.app/projects/securevault): Applied cryptography platform using AES-256 encryption, HMAC trapdoor blind indexing for encrypted search, and real-time audit trails built with Python, Streamlit, and SQLite. GitHub: https://github.com/virajj12/securevault
-- [Smart Hotel Monitoring System](https://virajjain.vercel.app/projects/smart-hotel-monitoring-system): Real-time YOLO and OpenCV computer-vision system via FastAPI for kitchen hygiene monitoring, pest/dress-code detection, and threaded SMTP snapshot alerts. GitHub: https://github.com/vinith-0430/Smart-hotel-monitoring-system
+- [College Connect](https://virajjain.vercel.app/projects/college-connect): Full-stack MERN collaboration platform with role-based access control (RBAC), JWT authentication, and indexed MongoDB queries (React.js, Node.js, Express.js, MongoDB). Live: https://college-connect-alvas.vercel.app | GitHub: https://github.com/virajj12/College-Connect
+- [VerspeKtive](https://virajjain.vercel.app/projects/verspektive): Multi-brand media and production company website designed and built as sole developer in Next.js, TypeScript, Tailwind CSS, Framer Motion, and GSAP, deployed on Vercel. Live: https://theverspektive.com (verspektive.in)
+- [Smart Hotel Monitoring System](https://virajjain.vercel.app/projects/smart-hotel-monitoring-system): Real-time PPE and kitchen hygiene violation detection using Python, FastAPI, YOLOv8, OpenCV, MongoDB, and React.js (~18 FPS, ~1.8 s alert latency on GTX 1650) with asynchronous multithreaded alert delivery; IEEE-format paper co-authored. GitHub: https://github.com/vinith-0430/Smart-hotel-monitoring-system
+- [SecureVault](https://virajjain.vercel.app/projects/securevault): Encrypted credential manager using AES-256 encryption, HMAC-based blind indexing, audit logging, input validation, and secure SDLC practices (Python, Streamlit, SQLite, AES-256). GitHub: https://github.com/virajj12/securevault
+- [Habit Tracker Pro](https://virajjain.vercel.app/projects/habit-tracker-pro): Full-stack analytics dashboard with a custom React heatmap and REST APIs aggregating user habit trends (React.js, Node.js, MongoDB, Tailwind CSS). Live: https://habit-tracker-pro-azure.vercel.app/ | GitHub: https://github.com/virajj12/habit-tracker-pro
 
-## Core Skills & Certifications
-- Languages & Frontend: Java, Python, JavaScript, C, React.js, HTML5, CSS3
-- Backend & Data Engineering: Node.js, FastAPI, Streamlit, Pandas, NumPy
-- Databases & Cloud: SQL, MongoDB, SQLite, Firebase, Vercel
-- Certifications: Infosys Springboard – Associate in IT Foundation Skills (Java), DSA, DBMS, NoSQL
+## Technical Skills
+- Languages: Python, JavaScript, TypeScript, C, SQL, HTML, CSS
+- Frontend: React.js, Next.js, Tailwind CSS
+- Backend & APIs: Node.js, Express.js, FastAPI, REST APIs, Asynchronous Programming, Multithreading
+- Databases: MongoDB, SQLite
+- Tools & Platforms: Git, GitHub, Linux, Postman, Vercel
+- Security: AES-256 Encryption, HMAC, JWT Authentication, Role-Based Access Control (RBAC)
+- AI & Computer Vision: YOLOv8, OpenCV, Object Detection
 
 ## Education & Leadership
-- B.E. Computer Science, Alva's Institute of Engineering and Technology (Pursuing, CGPA 7.81)
-- Promotion Team Lead, Xypheria (National Level Hackathon) — drove 100,000+ dashboard views
-- Video Editor & Social Media Team, TEDx AIET
+- B.E. Computer Science Engineering, Alva's Institute of Engineering and Technology (AIET), 2027 | CGPA 7.81 — Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks, Software Engineering
+- PUC (Higher Secondary), Jain Junior College, Moodbidri — 89.33%
+- SSLC (Secondary School), Blossom English Medium School — 94.56%
+- Promotion Team Lead, Xypheria National Hackathon — led outreach driving 150,000+ platform views
+- Media & Production Team, TEDx AIET — scripted and edited video content to event quality standards
+- Technical Event Operations — coordinated workshop scheduling, logistics, and setup
 
 ## Contact & Profiles
 - Email: vjvirajjain122005@gmail.com
 - GitHub: https://github.com/virajj12
 - LinkedIn: https://linkedin.com/in/viraj-jain25
-- Location: Karnataka, India
+- Location: Moodbidri, Karnataka, India
